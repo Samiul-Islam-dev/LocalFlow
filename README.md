@@ -1,8 +1,8 @@
 # LocalFlow
 
 A simple, clean workspace I built to manage daily tasks and track personal expenses in one place without switching between multiple apps.
-
-**Live App:** https://vercel.app
+Live App : 
+https://local-flow-ebon.vercel.app
 
 ## What It Does
 - **Kanban Task Board:** Organize tasks across *To Do*, *In Progress*, and *Done* columns using native HTML5 drag-and-drop.
@@ -18,7 +18,7 @@ A simple, clean workspace I built to manage daily tasks and track personal expen
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com
+  git clone    https://github.com/Samiul-Islam-dev/LocalFlow.git
    cd LocalFlow
    ```
 
