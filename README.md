@@ -1,50 +1,38 @@
 # LocalFlow
 
-Zero-login task and expense tracker. Kanban board for tasks, income and expense ledger with summary, search and category filter. Public workspace, no accounts.
+A simple, clean workspace I built to manage daily tasks and track personal expenses in one place without switching between multiple apps.
+
+**Live App:** https://vercel.app
+
+## What It Does
+- **Kanban Task Board:** Organize tasks across *To Do*, *In Progress*, and *Done* columns using native HTML5 drag-and-drop.
+- **Expense Ledger:** Log daily income and expenses with category filters, search, and automatic balance summaries.
+- **Responsive UI:** Built with React and Tailwind CSS, supporting both light and dark modes.
 
 ## Tech Stack
+- **Frontend:** React (Vite), Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas (Mongoose)
 
-- Client: React (Vite), Context API with useReducer, Tailwind CSS, native HTML5 drag and drop
-- Server: Node.js, Express, Mongoose, dotenv, cors
-- Database: MongoDB (Atlas or local)
+## Running Locally
 
-## Local Setup
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com
+   cd LocalFlow
+   ```
 
-Requirements: Node.js 18 or newer and a MongoDB connection string.
+2. **Start the backend**
+   ```bash
+   cd server
+   npm install
+   # Create a .env file with MONGO_URI=your_mongodb_connection_string
+   npm run dev
+   ```
 
-```
-cd server
-cp .env.example .env
-npm install
-npm run dev
-```
-
-Edit `server/.env` and set `MONGO_URI`. The API runs on http://localhost:5000.
-
-```
-cd client
-cp .env.example .env
-npm install
-npm run dev
-```
-
-The client runs on http://localhost:5173. `VITE_API_URL` in `client/.env` must point to the API.
-
-Production build of the client: `npm run build` inside `client/`.
-
-## API Endpoints
-
-Base path: `/api`
-
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | /health | Service and database status |
-| GET | /tasks | List tasks |
-| POST | /tasks | Create task (title, status, priority, dueDate) |
-| PUT | /tasks/:id | Update task fields |
-| DELETE | /tasks/:id | Delete task |
-| GET | /expenses | List entries |
-| POST | /expenses | Create entry (title, amount, type, category, date) |
-| DELETE | /expenses/:id | Delete entry |
-
-Errors return JSON in the form `{ "message": "..." }` with status 400 (validation), 404 (not found) or 500.
+3. **Start the frontend**
+   ```bash
+   cd client
+   npm install
+   npm run dev
+   ```
